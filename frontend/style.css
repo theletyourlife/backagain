@@ -1,0 +1,74 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Estilo geral da página */
+  body {
+    background: linear-gradient(135deg, #f0f4f8, #d9e4ec);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center;     /* Centraliza horizontalmente */
+    padding: 30px;
+    text-align: center;
+  }
+  
+  /* Título */
+  h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 2rem;
+  }
+  
+  /* Lista de músicas */
+  #lista-musicas {
+    list-style: none;
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+  }
+  
+  #lista-musicas li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s ease;
+  }
+  
+  #lista-musicas li:last-child {
+    border-bottom: none;
+  }
+  
+  #lista-musicas li:hover {
+    background: #f9f9f9;
+    cursor: pointer;
+  }
+  
+  /* Botão */
+  button {
+    background-color: #4a90e2;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #357ab8;
+  }
+  
+  button a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  
